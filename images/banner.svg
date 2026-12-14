@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+  <title>Min Voice: a real-time minority-vote party game</title>
+  <defs>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#d9480f" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d9480f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#2e2e2b"/>
+    </pattern>
+    <mask id="m"><rect width="24" height="24" fill="#fff"/><g fill="#000" stroke="#000" stroke-width="2.4"><circle cx="12" cy="7" r="3.4"/><path d="M6 22v-2.5a6 6 0 0 1 12 0V22z"/></g></mask>
+    <symbol id="p" viewBox="0 0 12 16" width="12" height="16"><circle cx="6" cy="4" r="3.4"/><path d="M0 16v-2.5a6 6 0 0 1 12 0V16z"/></symbol>
+  </defs>
+
+  <rect width="1280" height="400" fill="#111111"/>
+  <rect width="1280" height="400" fill="url(#dots)"/>
+  <rect width="1280" height="400" fill="url(#glow)"/>
+
+  <!-- brand -->
+  <g transform="translate(80 64) scale(2.25)">
+    <g fill="#cfcfc9" mask="url(#m)"><circle cx="4.75" cy="9.5" r="2.6"/><path d="M0 22v-2a4.75 4.75 0 0 1 9.5 0v2z"/><circle cx="19.25" cy="9.5" r="2.6"/><path d="M14.5 22v-2a4.75 4.75 0 0 1 9.5 0v2z"/></g>
+    <g fill="#f06a2f"><circle cx="12" cy="7" r="3.4"/><path d="M6 22v-2.5a6 6 0 0 1 12 0V22z"/></g>
+  </g>
+  <rect x="150" y="78" width="232" height="30" rx="15" fill="#d9480f" fill-opacity="0.16" stroke="#f06a2f" stroke-opacity="0.5"/>
+  <text x="266" y="98" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#ffb08a">REAL-TIME PARTY GAME</text>
+
+  <text x="76" y="212" font-size="92" font-weight="800" letter-spacing="-2" fill="#f6f6f3">Min <tspan fill="#f06a2f">Voice</tspan></text>
+  <text x="80" y="262" font-size="25" fill="#cfcfc9">Pick the less popular side. Survive the round.</text>
+  <g>
+    <rect x="80" y="296" width="92" height="34" rx="17" fill="#1e1e1c" stroke="#3a3a36"/><text x="126.0" y="318" text-anchor="middle" font-size="15" fill="#cfcfc9">React 19</text>
+    <rect x="182" y="296" width="104" height="34" rx="17" fill="#1e1e1c" stroke="#3a3a36"/><text x="234.0" y="318" text-anchor="middle" font-size="15" fill="#cfcfc9">Express 5</text>
+    <rect x="296" y="296" width="140" height="34" rx="17" fill="#1e1e1c" stroke="#3a3a36"/><text x="366.0" y="318" text-anchor="middle" font-size="15" fill="#cfcfc9">Neon Postgres</text>
+    <rect x="446" y="296" width="80" height="34" rx="17" fill="#1e1e1c" stroke="#3a3a36"/><text x="486.0" y="318" text-anchor="middle" font-size="15" fill="#cfcfc9">Vercel</text>
+  </g>
+
+  <!-- round card -->
+  <rect x="700" y="52" width="500" height="296" rx="22" fill="#1e1e1c" stroke="#3a3a36"/>
+  <text x="724" y="92" font-size="13" font-weight="700" letter-spacing="2" fill="#a8a8a2">ROUND 3 · RESULT</text>
+  <rect x="1112" y="74" width="64" height="26" rx="13" fill="#111111" stroke="#3a3a36"/>
+  <text x="1144" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#f06a2f">0:00</text>
+  <text x="724" y="134" font-size="27" font-weight="700" fill="#f6f6f3">Pineapple on pizza?</text>
+
+  <rect x="724" y="154" width="452" height="54" rx="12" fill="#111111" stroke="#3a3a36"/>
+  <rect x="725" y="155" width="324" height="52" rx="11" fill="#2e2e2b"/>
+  <text x="746" y="188" font-size="20" font-weight="700" fill="#a8a8a2">Yes</text>
+  <text x="1156" y="188" text-anchor="end" font-size="15" fill="#a8a8a2">18 votes · out</text>
+
+  <rect x="724" y="220" width="452" height="54" rx="12" fill="#111111" stroke="#f06a2f" stroke-width="1.5"/>
+  <rect x="725" y="221" width="126" height="52" rx="11" fill="#d9480f" fill-opacity="0.35"/>
+  <text x="746" y="254" font-size="20" font-weight="700" fill="#ffb08a">No</text>
+  <text x="1156" y="254" text-anchor="end" font-size="15" font-weight="700" fill="#f06a2f">7 votes · survives</text>
+
+  <g>
+    <use href="#p" x="724.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="741.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="759.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="776.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="794.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="811.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="829.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="846.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="864.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="881.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="899.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="916.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="934.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="951.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="969.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="986.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="1004.0" y="306" fill="#3a3a36"/>
+    <use href="#p" x="1021.5" y="306" fill="#3a3a36"/>
+    <use href="#p" x="1039.0" y="306" fill="#f06a2f"/>
+    <use href="#p" x="1056.5" y="306" fill="#f06a2f"/>
+    <use href="#p" x="1074.0" y="306" fill="#f06a2f"/>
+    <use href="#p" x="1091.5" y="306" fill="#f06a2f"/>
+    <use href="#p" x="1109.0" y="306" fill="#f06a2f"/>
+    <use href="#p" x="1126.5" y="306" fill="#f06a2f"/>
+    <use href="#p" x="1144.0" y="306" fill="#f06a2f"/>
+  </g>
+</svg>
